@@ -1,0 +1,239 @@
+/* ===============================
+   GLOBAL
+=============================== */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f5f7fb;
+}
+
+/* ===============================
+   ANIMATION PAGE
+=============================== */
+#content {
+    padding: 15px;
+    margin-top: 65px;
+    margin-bottom: 70px;
+}
+
+.page {
+    animation: slideFade 0.25s ease;
+}
+
+@keyframes slideFade {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===============================
+   NAVBAR
+=============================== */
+.top-nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 60px;
+
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 15px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+    z-index: 1000;
+}
+
+/* LEFT */
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* LOGO */
+.logo-box {
+    height: 40px;
+    width: 40px;
+    border-radius: 8px;
+    overflow: hidden;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* APP NAME */
+.app-name {
+    color: #333;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* RIGHT */
+.nav-right {
+    display: flex;
+    gap: 10px;
+}
+
+.nav-btn {
+    background: white;
+    border: none;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* ===============================
+   BOTTOM NAV
+=============================== */
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    height: 65px;
+
+    background: #fff;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+
+    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* BUTTON */
+.bottom-nav button {
+    background: none;
+    border: none;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    color: #777;
+    font-size: 11px;
+
+    transition: 0.2s;
+    position: relative;
+
+    padding: 5px 10px;
+    border-radius: 10px;
+}
+
+.bottom-nav button i {
+    font-size: 20px;
+}
+
+/* ACTIVE */
+.bottom-nav button.active {
+    color: #0d6efd;
+    transform: scale(1.1);
+}
+
+/* CLICK */
+.bottom-nav button:active {
+    transform: scale(0.9);
+}
+
+/* RIPPLE */
+.bottom-nav button {
+    overflow: hidden;
+}
+
+.ripple {
+    position: absolute;
+    border-radius: 50%;
+    transform: scale(0);
+    background: rgba(13, 110, 253, 0.3);
+    animation: rippleEffect 0.4s linear;
+}
+
+@keyframes rippleEffect {
+    to {
+        transform: scale(4);
+        opacity: 0;
+    }
+}
+
+/* ===============================
+   CARDS
+=============================== */
+.card {
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+    border: none;
+}
+
+/* ===============================
+   📢 BLOG SECTION
+=============================== */
+
+.blog-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* CARD BLOG */
+.blog-card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* IMAGE */
+.blog-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+/* CONTENT */
+.blog-content {
+    padding: 10px;
+}
+
+.blog-title {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.blog-text {
+    font-size: 13px;
+    color: #666;
+}
+
+/* BUTTON */
+.blog-btn {
+    margin-top: 10px;
+    display: inline-block;
+    background: #0d6efd;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.blog-btn:hover {
+    background: #0b5ed7;
+}
